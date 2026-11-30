@@ -299,3 +299,20 @@ footer {
     transition: none !important;
   }
 }
+/* Fix social media buttons alignment */
+.social-buttons {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+}
+
+.social-buttons a,
+.social-buttons button {
+    display: inline-flex !important;
+    width: auto !important;
+    flex: 0 0 auto;
+}
