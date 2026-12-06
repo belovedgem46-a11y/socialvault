@@ -316,3 +316,118 @@ footer {
     width: auto !important;
     flex: 0 0 auto;
 }
+
+/* ===== SOCIALVAULT FUTURISTIC BRANDING ===== */
+
+header .sv-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    position: relative;
+    overflow: visible;
+}
+
+.sv-emblem {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    background: linear-gradient(145deg, #111a38, #090d20);
+    border: 1px solid rgba(0, 229, 255, 0.8);
+    box-shadow:
+        0 0 12px rgba(0, 229, 255, 0.5),
+        0 0 25px rgba(145, 60, 255, 0.35),
+        inset 0 0 15px rgba(0, 229, 255, 0.15);
+}
+
+.sv-letters {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: -3px;
+    background: linear-gradient(120deg, #ffffff, #00e5ff, #a855ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    z-index: 2;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.35);
+}
+
+.sv-orbit {
+    position: absolute;
+    width: 67px;
+    height: 25px;
+    border: 1px solid rgba(0, 229, 255, 0.65);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.sv-orbit-one {
+    transform: rotate(45deg);
+    animation: svOrbit 7s linear infinite;
+}
+
+.sv-orbit-two {
+    border-color: rgba(168, 85, 255, 0.75);
+    transform: rotate(-45deg);
+    animation: svOrbit 9s linear infinite reverse;
+}
+
+.sv-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.sv-brand-name {
+    font-size: clamp(17px, 4vw, 23px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #ffffff;
+    line-height: 1.1;
+    text-shadow: 0 0 12px rgba(0, 229, 255, 0.35);
+}
+
+.sv-brand-name span {
+    background: linear-gradient(90deg, #00e5ff, #a855ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.sv-brand-text small {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #8ca5d9;
+    font-weight: 700;
+}
+
+@keyframes svOrbit {
+    from {
+        rotate: 0deg;
+    }
+    to {
+        rotate: 360deg;
+    }
+}
+
+.sv-emblem {
+    animation: svGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes svGlow {
+    from {
+        box-shadow:
+            0 0 10px rgba(0, 229, 255, 0.35),
+            0 0 18px rgba(145, 60, 255, 0.2);
+    }
+    to {
+        box-shadow:
+            0 0 18px rgba(0, 229, 255, 0.75),
+            0 0 30px rgba(145, 60, 255, 0.5);
+    }
+}
+
